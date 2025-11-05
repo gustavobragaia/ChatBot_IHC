@@ -100,3 +100,4 @@ chatbot_gemini/chatbot$ `ionic generate page pages/login`
 No terminal
 
 chatbot_gemini/chatbot$ `ionic generate component components/menu`
+# ChatBot_IHC
